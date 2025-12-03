@@ -1,0 +1,40 @@
+/* Base config: variables + reset + root font-size */
+:root{
+--purple-50: hsl(260 100% 95%);
+--purple-300: hsl(264 82% 80%);
+--purple-500: hsl(263 55% 52%);
+--neutral-100: hsl(214 17% 92%);
+--neutral-400: hsl(224 10% 45%);
+--dark-blue: hsl(219 29% 14%);
+
+
+--radius: 1.6rem; /* 16px visual */
+--gap: 1.8rem;
+--container-max: 110rem;
+}
+
+
+/* Make 1rem = 10px (62.5% of 16px) */
+html { font-size: 62.5%; }
+
+
+/* sensible defaults */
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family: 'Barlow Semi Condensed', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+font-weight:500;
+font-size:1.6rem; /* 16px */
+color:var(--dark-blue);
+background: linear-gradient(180deg, var(--purple-50), #fff);
+}
+
+
+.visually-hidden{ position:absolute !important; height:1px; width:1px; overflow:hidden; clip:rect(1px,1px,1px,1px); white-space:nowrap }
+
+
+.site{ max-width: var(--container-max); margin:0 auto; padding:3.2rem; }
+
+
+/* Utility */
+.attribution{ font-size:1.1rem; text-align:center; color:var(--neutral-400); }

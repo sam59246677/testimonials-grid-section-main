@@ -1,0 +1,41 @@
+/* Testimonials component (BEM): .testimonials, .testimonials__card, etc. */
+.testimonials{
+display:grid;
+gap:2rem;
+/* default single column on narrow viewports */
+grid-template-columns: 1fr;
+padding:2.4rem 1.6rem;
+container-type: inline-size; /* allows container queries */
+}
+
+
+.testimonials__card{
+background:#fff;
+border-radius:var(--radius);
+padding:2rem;
+display:flex;
+gap:1.6rem;
+align-items:flex-start;
+box-shadow: 0 0.8rem 2rem rgba(31, 31, 31, 0.06);
+transition: transform .22s ease, box-shadow .22s ease;
+}
+.testimonials__card:focus{
+outline: 0.4rem solid color-mix(in srgb, var(--purple-500) 16%, white);
+transform: translateY(-0.4rem);
+}
+
+
+.testimonials__avatar{
+width:6.4rem; height:6.4rem; border-radius:50%; object-fit:cover; flex:0 0 auto;
+}
+
+
+.testimonials__name{ font-weight:600; margin:0 0 .4rem 0; font-size:1.6rem }
+.testimonials__role{ color:var(--neutral-400); margin:0 0 .8rem 0; font-size:1.2rem }
+.testimonials__quote{ margin:0; font-size:1.4rem; color:var(--dark-blue); line-height:1.45 }
+
+
+/* --- Container query for wider containers (modern approach) --- */
+@container (min-width: 80rem) {
+/* When the testimonials container is at least 800px (80rem => 800px) */
+}
